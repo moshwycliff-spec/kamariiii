@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamari Luxurious Tours | Explore the Pearl of Africa</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <link rel="stylesheet" href="form.css">
+     <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="shortcut icon" href="kamari.png" type="image/x-icon">
+    
+</head>
+<body>
+
+    <nav class="navbar" id="navbar">
+         <img src="./images/kamari.png" alt="company-logo" style="height: 9%; width: 9%; border-radius: 50%;">
+        <a href="#Home" class="logo">KAMARI<span>LUXURIOUS TOURS UGANDA</span></a>
+        <button class="menu-btn" id="menu-btn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about us.html">About Us</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="tours.html">Our Safaris</a></li>
+        <li><a href="contact.html">Get In Touch</a></li>
+      </ul>
+    </nav>
+
+    <header class="hero tours-hero" id="Home">
+        <h1 class="reveal">Curated Uganda Safari Journeys</h1>
+        <p class="reveal">"The right itinerary should feel like it was waiting for your name."</p>
+        <a href="contact.html" class="btn-gold reveal" style="width: auto;">
+            <i class="fa-solid fa-envelope"></i> Request an Invitation
+        </a>
+    </header>
+
+    <section class="section page-story reveal" id="safari-welcome">
+        <div class="page-story-inner">
+            <div class="page-story-image" style="background-image: url('./images/2-Day-Bwindi-Gorilla-trekking-safari-starting-from-Kigali.webp')"></div>
+            <div class="page-story-text">
+                <p class="eyebrow">Safari Collection</p>
+                <h2>Choose a strong starting point, then make it yours.</h2>
+                <blockquote>"A safari becomes personal when the route respects your pace, your curiosity, and your comfort."</blockquote>
+                <p>
+                    This page gathers Kamari's main Uganda safari ideas into clear packages. Guests can begin with gorilla trekking, a grand wildlife circuit, culture and conservation, Jinja adventure, or a quiet wellness route, then the tourism desk adjusts dates, lodges, permits, guides, and special requests.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section reveal" id="safari-overview">
+        <div class="section-title">
+            <h2>Our Safari Collection</h2>
+            <p>
+                Kamari Luxurious Tours designs private Uganda journeys around primate forests, savannah wildlife, waterfalls, culture, conservation, wellness, and luxury service. The packages below come from Kamari's business plan and can be customized for couples, families, photographers, conscious travelers, and premium small groups.
+            </p>
+            <div class="divider"></div>
+        </div>
+
+        <div class="grid-3">
+            <div class="card">
+                <i class="fa-solid fa-binoculars"></i>
+                <h3>Uganda Wildlife Safaris</h3>
+                <p>Murchison Falls, Queen Elizabeth, Ishasha, Lake Mburo, boat safaris, Big Five extensions, birding, and private bush dining.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-person-hiking"></i>
+                <h3>Primate Encounters</h3>
+                <p>Bwindi gorillas, Kibale chimpanzees, Mgahinga golden monkeys, forest walks, permit handling, and premium lodge coordination.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-compass"></i>
+                <h3>Culture & Wellness</h3>
+                <p>Ankole heritage, Batwa encounters, Imbalu learning, traditional dance, Lake Mutanda stillness, Kalinzu forest bathing, and mindful travel.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="featured-safaris">
+        <div class="section-title reveal">
+            <h2>Uganda Itinerary Packages</h2>
+            <p>Premium starting points that can be tailored to your dates, budget, comfort, and interests.</p>
+            <div class="divider"></div>
+        </div>
+
+        <div class="tours-container">
+            <div class="tour-item reveal" id="great-apes">
+                <div class="tour-bg" style="background-image: url('./images/Uganda-Gorilla-Trekking-Families-820x520-1.webp')"></div>
+                <div class="tour-overlay"></div>
+                <h3>The Gorilla & Great Apes Curator</h3>
+                <p>6 days in Bwindi and Kibale with gorilla trekking, chimpanzees, VIP permit handling, luxury lodges, and optional habituation upgrade.</p>
+            </div>
+
+            <div class="tour-item reveal" id="grand-safari">
+                <div class="tour-bg" style="background-image: url('./images/safari-vacation-uganda.jpg.webp')"></div>
+                <div class="tour-overlay"></div>
+                <h3>The Grand Safari</h3>
+                <p>10 days through Murchison Falls, Queen Elizabeth, Ishasha and Bwindi with luxury 4x4s, boat safaris, bush meals and primates.</p>
+            </div>
+
+            <div class="tour-item reveal" id="ankole-heritage">
+                <div class="tour-bg" style="background-image: url('./images/African Savannah.jpg')"></div>
+                <div class="tour-overlay"></div>
+                <h3>The Ankole Heritage Experience</h3>
+                <p>3 days at Nshenyi Cultural Village with long-horned cattle, milking rituals, Eshabwe, banana life, crafts, and fireside storytelling.</p>
+            </div>
+
+            <div class="tour-item reveal" id="pearl-silence">
+                <div class="tour-bg" style="background-image: url('./images/African Savannah.jpg')"></div>
+                <div class="tour-overlay"></div>
+                <h3>The Pearl of Silence</h3>
+                <p>7 days of digital detox between Lake Mutanda and Kalinzu Forest with device surrender, canoeing, yoga, journaling and forest healing.</p>
+            </div>
+
+            <div class="tour-item reveal" id="culture-immersion">
+                <div class="tour-bg" style="background-image: url('./images/top-10-safari-animals-to-spot-in-uganda-06.webp')"></div>
+                <div class="tour-overlay"></div>
+                <h3>Conservation & Culture Immersion</h3>
+                <p>7 days across Semliki, Lake Mburo, Lake Mutanda and Mgahinga with wellness, conservation learning, Batwa culture and golden monkeys.</p>
+            </div>
+
+            <div class="tour-item reveal" id="jinja-itanda">
+                <div class="tour-bg" style="background-image: url('./images/Uncover Your Must-Have Africa Travel List for Unforgettable Adventures_ (1).jpg')"></div>
+                <div class="tour-overlay"></div>
+                <h3>Jinja & Itanda Falls Escape</h3>
+                <p>A short adventure around Source of the Nile, Itanda Falls, rafting options, river viewpoints, coffee stops, and Busoga culture.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section reveal" id="sample-grand-safari">
+        <div class="heritage-feature">
+            <div class="heritage-img"></div>
+            <div class="heritage-text">
+                <h3>Sample Grand Safari Flow</h3>
+                <p>A polished Uganda circuit for guests who want wildlife, primates, water experiences, and authentic culture in one complete journey.</p>
+                <ul class="heritage-list">
+                    <li><i class="fa-solid fa-check"></i> Days 1-2: Entebbe arrival, airport transfer, Ziwa rhino tracking and Murchison Falls.</li>
+                    <li><i class="fa-solid fa-check"></i> Days 3-4: Nile boat safari, top of the falls, game drives and private bush dining.</li>
+                    <li><i class="fa-solid fa-check"></i> Days 5-6: Queen Elizabeth, Kazinga Channel boat cruise, crater scenery and Ishasha sector.</li>
+                    <li><i class="fa-solid fa-check"></i> Days 7-8: Bwindi gorilla trekking with premium lodge comfort and cultural add-ons.</li>
+                    <li><i class="fa-solid fa-check"></i> Days 9-10: Lake Mutanda, Ankole or Batwa cultural extension, then return transfer or fly-out support.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="section service-band reveal" id="tour-services">
+        <div class="section-title">
+            <h2>Kamari Services</h2>
+            <p>Everything needed to make the Uganda journey smooth, premium, and personal.</p>
+            <div class="divider"></div>
+        </div>
+        <div class="grid-3">
+            <div class="card">
+                <i class="fa-solid fa-plane-arrival"></i>
+                <h3>Airport Transfers</h3>
+                <p>Meet-and-greet service, Entebbe pickups, Kampala transfers, VIP support, and onward safari routing.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-car-side"></i>
+                <h3>Luxury 4x4 Safari Cars</h3>
+                <p>Private tourism vehicles with comfort seating, charging access, cooler space, and strong field reliability.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-language"></i>
+                <h3>Linguistic Tour Guides</h3>
+                <p>Professional guides who interpret wildlife, culture, language, history, safety, and guest needs throughout the journey.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="footer-logo">KAMARI</div>
+        <p>"Explore the pearl of Africa to its heights"</p>
+        <div class="social-links">
+            <a href="#" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+        <p style="font-size: 0.75rem; color: #555; margin-top: 40px;">
+            &copy; 2026 Kamari Luxurious Tours Uganda SMC Ltd. Registered with URSB & UTB.<br>
+            P.O Box 199058 Kampala GPO.
+        </p>
+       <p>
+        KAMARI &nbsp;&copy;All Rights Reserved.
+       </p>
+    </footer>
+
+    <!-- Toast for copy success -->
+    <div id="copy-toast"> Link copied to clipboard!</div>
+    <script src="main script.js"></script>
+</body>
+<!-- the website was coded by Mosh-wycliff @ 2026 -->
+</html>
